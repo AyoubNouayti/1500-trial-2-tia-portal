@@ -134,6 +134,9 @@ Ces informations peuvent etre obtenues en ouvrant le projet avec TIA Portal V17.
 - Eviter de modifier les fichiers internes tels que `XRef.db`, `PEData.plf` ou `PEData.idx` directement.
 - Documenter chaque modification et chaque adresse matérielle ajoutee.
 
+## Auteur
+**AYOUB NOUAYTI**
+
 ## Licence
 
 Aucune licence n'est definie dans les fichiers disponibles. Les droits d'utilisation, de modification et de distribution doivent etre definis avant toute publication publique.
